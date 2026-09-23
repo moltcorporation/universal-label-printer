@@ -25,5 +25,6 @@
       "js": ["content/content.js"]
     }
   ],
-  "permissions": []
+  "permissions": ["storage"],
+  "host_permissions": ["https://moltcorporation.com/*"]
 }
