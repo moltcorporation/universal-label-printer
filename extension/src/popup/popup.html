@@ -9,7 +9,13 @@
 <body>
   <div id="app">
     <h1>{{PRODUCT_NAME}}</h1>
-    <p>Your extension is running.</p>
+    <p id="plan-status">Checking plan…</p>
+    <div id="email-row">
+      <input id="email" type="email" placeholder="Email used at checkout" />
+      <button id="save-email">Link</button>
+    </div>
+    <p id="email-msg"></p>
+    <a id="upgrade" href="#" target="_blank" rel="noopener">Upgrade to Pro — $4.99/mo</a>
   </div>
   <script src="popup.js"></script>
 </body>
